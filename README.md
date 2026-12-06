@@ -4,13 +4,16 @@ I build self-hosted software that I run myself — at home, on a small VPS and o
 and publish it once it works for someone who isn't me. Every project says plainly what has been
 verified and what hasn't.
 
+The projects below are paused right now and their repositories are archived. I may pick some of
+them up again later.
+
 **Featured**
 
 | Project | What it is |
 |---|---|
 | [gameserver-stacks](https://github.com/Juice-de-Orange/gameserver-stacks) | Game servers on one Docker host from a web dashboard: Minecraft, Factorio, Valheim, Project Zomboid, Arma Reforger, Vintage Story, Avorion. |
-| [corkspace](https://github.com/Juice-de-Orange/corkspace) · [live demo](https://corkspace-demo.maxlworks.com) | An infinite pinboard you host yourself: notes, documents, checklists, images and link cards, tied together with red threads. |
-| [Custode](https://github.com/Juice-de-Orange/Custode) · [live demo](https://custode-demo.maxlworks.com) | Household platform: recipes, meal plan, shopping, calendars with CalDAV, chores, an encrypted vault — GDPR built in. |
+| [corkspace](https://github.com/Juice-de-Orange/corkspace) | An infinite pinboard you host yourself: notes, documents, checklists, images and link cards, tied together with red threads. |
+| [Custode](https://github.com/Juice-de-Orange/Custode) | Household platform: recipes, meal plan, shopping, calendars with CalDAV, chores, an encrypted vault — GDPR built in. |
 | [framescout](https://github.com/Juice-de-Orange/framescout) | Wildlife-camera pipeline: best frame per clip, MegaDetector + species classifier, MQTT/webhook out. |
 | [inkwake](https://github.com/Juice-de-Orange/inkwake) | Colour e-ink wall dashboard that sleeps at 92 µA between wakes. |
 
@@ -32,5 +35,3 @@ verified and what hasn't.
 C++ on ESP32/nRF52 (PlatformIO) · Kotlin
 
 Built with AI assistance.
-
-Questions, bugs or ideas: open an issue or a discussion in the project.
